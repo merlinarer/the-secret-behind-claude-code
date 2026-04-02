@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Secret Behind Claude Code</title>
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/themes/vue.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.css">
+  <style>
+    :root {
+      --theme-color: #7c3aed;
+      --theme-color-light: #a78bfa;
+      --accent-color: #10b981;
+    }
+
+    .sidebar-nav > a:nth-child(5) {
+      border-top: 1px solid var(--borderColor);
+      margin-top: 1rem;
+      padding-top: 1rem;
+    }
+
+    .sidebar-brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--theme-color);
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+
+    .mermaid {
+      background: #fafafa;
+      border-radius: 8px;
+      padding: 1rem;
+    }
+
+    .tip {
+      border-left-color: var(--theme-color);
+    }
+
+    .custom-block {
+      background: linear-gradient(135deg, #7c3aed10, #10b98110);
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+    }
+
+    .comparison-table th {
+      background: var(--theme-color);
+      color: white;
+      padding: 0.75rem;
+      text-align: left;
+    }
+
+    .comparison-table td {
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--borderColor);
+    }
+
+    .comparison-table tr:hover {
+      background: var(--theme-color);
+      background: linear-gradient(90deg, #7c3aed08, transparent);
+    }
+
+    code {
+      background: #f1f5f9;
+      border-radius: 4px;
+      padding: 0.2rem 0.4rem;
+      font-size: 0.9em;
+    }
+
+    pre code {
+      background: #1e1e1e;
+      color: #d4d4d4;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">Loading...</div>
+  <script>
+    window.$docsify = {
+      name: 'Claude Code 揭秘',
+      repo: '',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      auto2top: true,
+      search: {
+        placeholder: '搜索...',
+        noData: '没有结果',
+        depth: 3
+      },
+      mermaid: {
+        theme: 'default',
+        startOnLoad: true
+      },
+      copyCode: {
+        buttonText: '复制',
+        errorText: '复制失败',
+        successText: '已复制'
+      },
+      pagination: {
+        previousText: '上一篇',
+        nextText: '下一篇',
+        crossChapter: true
+      }
+    }
+  </script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-mermaid/dist/docsify-mermaid.js"></script>
+</body>
+</html>
