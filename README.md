@@ -48,6 +48,10 @@ npx docsify-cli serve .
 python -m http.server 3000
 ```
 
+## 源码参考
+- [Claude Source](https://github.com/noya21th/claude-source-leaked/tree/main/src)
+
+
 ## License
 
 MIT
