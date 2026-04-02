@@ -6,7 +6,7 @@
 > 用图解和流程图深入解析 AI 编程 Agent 的工程实现
 
 <p align="center">
-  <a href="https://YOUR_USERNAME.github.io/the-secret-behind-claude-code/"><strong>📖 在线阅读 →</strong></a>
+  <a href="https://merlinarer.github.io/the-secret-behind-claude-code/"><strong>📖 在线阅读 →</strong></a>
 </p>
 
 ---
@@ -37,15 +37,6 @@
 ├── 🛡️ 安全设计       - 5层纵深防御
 └── ⚡ 性能优化       - 流式预执行与缓存
 ```
-
-## 与 how-claude-code-works-main 的区别
-
-| 维度 | how-claude-code-works-main | the-secret-behind-claude-code |
-|------|---------------------------|-------------------------------|
-| 风格 | 技术手册、代码详解 | 图解博客、视觉化呈现 |
-| 格式 | 章节式、深度代码分析 | 卡片式、流程图为主 |
-| 重点 | "代码做了什么" | "如何工作的" |
-| 受众 | 想要造 Agent 的开发者 | 想要理解原理的用户 |
 
 ## 本地运行
 
